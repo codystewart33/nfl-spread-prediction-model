@@ -1,10 +1,10 @@
 {
   "season": 2026,
-  "week": 12,
+  "week": 13,
   "edge_threshold": 4.0,
-  "training_games": 2213,
-  "generated_at": "2026-11-24T23:29:26+00:00",
-  "odds_api_credits_remaining": "492",
+  "training_games": 2229,
+  "generated_at": "2026-12-02T12:27:50+00:00",
+  "odds_api_credits_remaining": "499",
   "model": "StandardScaler + Ridge(alpha=10)",
   "features": [
     "pass_epa_diff",
